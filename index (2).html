@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onreal | Property sourcing and management, Boston, Lincolnshire</title>
+<meta name="description" content="Onreal helps landlords and property investors in Boston, Lincolnshire with sourcing, assessment, setup and management.">
+<meta property="og:title" content="Onreal">
+<meta property="og:description" content="Property opportunities. Clear communication. Considered management.">
+<meta property="og:url" content="https://onreal.co.uk/">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2142;--blue:#2f6fd6;--bg:#f6f8fc;--fg:#14233d;--card:#fff;--line:#d5deee;--glow:#ffd58a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#08142a;--fg:#e6edfa;--card:#0f2040;--line:#263a60;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:17px/1.65 Figtree,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem}
+h3{font-size:1.4rem;margin-bottom:.4rem}
+a{color:inherit}
+nav{position:fixed;inset:12px 4% auto;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 1.4rem;border-radius:50px;background:rgba(13,33,66,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff;border:1px solid #ffffff26}
+nav a{text-decoration:none}
+nav b{font:700 1.5rem Figtree,sans-serif}
+nav div{display:flex;gap:1.5rem}
+header{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:110px 6% 70px;color:#fff;background:linear-gradient(#071530,#173b73 60%,#8a8fb8)}
+.orb{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(90px);background:var(--blue);opacity:.6;top:-80px;right:-60px;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-220px,140px)}}
+.hero{position:relative;z-index:2;max-width:760px;animation:focus 1.4s ease both}
+@keyframes focus{from{opacity:0;filter:blur(14px);transform:translateY(20px)}}
+h1{font-size:clamp(2.3rem,5.5vw,4.2rem);margin-bottom:1.2rem}
+.btn{display:inline-block;border:1px solid #fff;border-radius:50px;padding:.8rem 1.6rem;margin:1.4rem .6rem 0 0;font:500 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer;background:transparent;color:inherit;transition:.3s}
+.btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0004}
+svg{position:absolute;bottom:-1px;left:0;width:100%;height:260px}
+.win{fill:var(--glow);animation:lamp 5s ease-in-out infinite alternate}
+.win:nth-of-type(2n){animation-delay:-2s}.win:nth-of-type(3n){animation-delay:-3.5s}
+@keyframes lamp{0%,30%{opacity:.25}60%,100%{opacity:1}}
+section{padding:6rem 6%;max-width:1200px;margin:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:3.5rem}
+ul{list-style:none}
+li{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;list-style:decimal inside;margin-top:2rem}
+.steps li{border:0;border-top:2px solid var(--blue)}
+.glass{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;padding:clamp(1.3rem,4vw,2.5rem);box-shadow:0 24px 60px #0d214220}
+#contact{position:relative;isolation:isolate}
+#contact:before{content:"";position:absolute;z-index:-1;width:50%;height:50%;left:30%;top:25%;background:var(--blue);filter:blur(110px);opacity:.3}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem}
+fieldset{display:contents;border:0}
+fieldset[disabled]{display:none}
+label{font-weight:500;font-size:.95rem}
+input,select,textarea{display:block;width:100%;margin-top:.3rem;padding:.75rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit}
+.full{grid-column:1/-1}
+.tabs .btn{margin:0 .5rem 1.5rem 0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+footer{background:#0d2142;color:#dbe5f7;padding:3rem 6%}
+.reveal{transition:filter .9s,opacity .9s}
+.hide{opacity:0;filter:blur(10px)}
+.two-o{top:auto;right:auto;left:-120px;bottom:80px;background:#d98ab0;animation-duration:19s;animation-direction:alternate-reverse}
+.ticker{overflow:hidden;background:#0d2142;color:#fff;padding:1rem 0}
+.ticker div{display:flex;width:max-content;animation:run 30s linear infinite}
+.ticker span{padding:0 2rem;font:1.2rem Marcellus,serif;white-space:nowrap}
+@keyframes run{to{transform:translateX(-50%)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.5rem;margin-top:2rem}
+.card{transition:transform .5s,box-shadow .5s}
+.card:hover{transform:translateY(-10px);box-shadow:0 24px 40px #0d214233}
+.art{overflow:hidden;border-radius:18px;margin-bottom:1rem}
+.pic{position:static;display:block;height:auto;transition:transform .8s,filter .8s}
+.card:hover .pic{transform:scale(1.1)}
+.cards:hover .card:not(:hover) .pic{filter:blur(3px)}
+.sun{animation:rise 6s ease-in-out infinite alternate}
+@keyframes rise{to{transform:translateY(16px)}}
+details{margin-top:1rem;padding:1.2rem 1.5rem!important}
+summary{cursor:pointer;font-weight:700}
+details[open] p{animation:focus .6s ease}
+.bar{position:fixed;top:0;left:0;height:4px;width:100%;z-index:9;background:#6ea8ff;transform-origin:left;transform:scaleX(0)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 18s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.15)}}
+header:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071530ee,#071530aa 60%,#07153055)}
+.orb{z-index:1;opacity:.35}
+header .hero{z-index:2}
+.art{aspect-ratio:4/3;background:#22508f}
+.art .pic,.wide .pic{width:100%;height:100%;object-fit:cover}
+.wide{aspect-ratio:21/9;overflow:hidden;border-radius:24px;margin:1.5rem 0;background:#22508f}
+/* premium theme */
+:root{--gold:#d9b26a}
+header{gap:3rem;justify-content:space-between;flex-wrap:wrap}
+header .hero{flex:1 1 480px}
+h1{font-size:clamp(2.4rem,5vw,4.4rem);text-shadow:0 4px 30px #0007}
+.side{position:relative;z-index:2;flex:0 1 360px;padding:1.8rem;border-radius:28px;background:#ffffff1a;backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid #ffffff40;box-shadow:0 30px 80px #0006;animation:focus 1.4s .4s ease both}
+.side a{display:block;text-decoration:none;margin-top:1rem;padding:1rem 1.2rem;border-radius:16px;background:#07153088;border:1px solid #ffffff22;transition:.35s}
+.side a:hover{border-color:var(--gold);transform:translateX(8px)}
+.side b{display:block;color:var(--gold);font-size:1.1rem}
+.btn.solid{background:linear-gradient(120deg,#e8c988,#c99a4b,#f0d79e);background-size:200%;border-color:transparent;color:#0d2142;font-weight:700}
+.btn.solid:hover{background-position:100%}
+h2:after{content:"";display:block;width:70px;height:3px;background:var(--gold);margin-top:.6rem}
+.ticker{border-block:1px solid #d9b26a66}
+.ticker span{color:var(--gold)}
+.cards{gap:1.2rem}
+.card{position:relative;overflow:hidden;min-height:420px;border-radius:24px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:.6rem}
+.card .art{position:absolute;inset:0;margin:0;border-radius:0;aspect-ratio:auto}
+.card h3,.card p{position:relative;z-index:1;padding:0 1rem}
+.card p{padding-block:.8rem 1rem;background:#07153099;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:16px;margin-top:.4rem}
+.card h3{text-shadow:0 2px 12px #000}
+.card:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#071530dd);pointer-events:none}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border-top:3px solid var(--gold);border-radius:18px;padding:1.5rem;box-shadow:0 18px 40px #0d21421a;transition:transform .35s}
+.steps li:before{content:counter(s);font:3rem Marcellus,serif;color:var(--gold)}
+.steps li:hover{transform:translateY(-8px)}
+#landlords li,#investors li{padding-left:2rem;position:relative;transition:padding .3s}
+#landlords li:before,#investors li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+#landlords li:hover,#investors li:hover{padding-left:2.5rem}
+@media(max-width:700px){nav div{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.menu{display:none;background:none;border:1px solid #ffffff66;color:#fff;border-radius:30px;padding:.5rem 1rem;font:inherit}
+html,body{overflow-x:clip}
+img{max-width:100%}
+@media(max-width:800px){
+html{scroll-padding-top:80px}
+nav{inset:8px 10px auto;padding:.6rem 1rem;flex-wrap:wrap;border-radius:24px;background:#0d2142f2;backdrop-filter:none;-webkit-backdrop-filter:none}
+.menu{display:block}
+nav div,nav .cta{display:none}
+nav.open div,nav.open .cta{display:flex;width:100%;flex-direction:column;gap:0}
+nav.open a:not(:first-child){padding:.7rem 0}
+header{min-height:0;padding:100px 20px 40px;gap:1.5rem;flex-direction:column;align-items:stretch}
+header .hero{flex:none}
+.side{flex:none;padding:1.2rem}
+.side,.card p,.glass{backdrop-filter:none;-webkit-backdrop-filter:none}
+.side{background:#071530cc}
+.glass{background:var(--card)}
+h1{font-size:2.2rem}
+.hero .btn{display:block;text-align:center;margin:.8rem 0 0}
+section{padding:3.5rem 20px}
+.two{gap:1.5rem}
+.card{min-height:360px}
+.wide{aspect-ratio:4/3}
+.orb,#contact:before,.bg,.hero,.side,.sun{animation:none}
+.orb{display:none}
+.hide{opacity:1;filter:none}
+.cards:hover .card:not(:hover) .pic{filter:none}
+input,select,textarea{font-size:16px}
+.tabs .btn{width:100%}
+.ticker span{padding:0 1rem;font-size:1rem}
+}
+footer{padding:4rem 6% 2rem;border-top:3px solid var(--gold,#d9b26a)}
+.cols{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1fr;gap:2rem;max-width:1100px;margin:auto}
+footer h3{font-size:1.8rem}
+footer h4{color:var(--gold,#d9b26a);margin-bottom:.6rem}
+footer a{display:block;text-decoration:none;padding:.25rem 0;overflow-wrap:anywhere}
+footer a:hover{color:var(--gold,#d9b26a)}
+.legal{max-width:1100px;margin:2.5rem auto 0;padding-top:1.2rem;border-top:1px solid #ffffff26;font-size:.85rem}
+@media(max-width:800px){footer{padding:3rem 20px 2rem}.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<nav><a href="#top"><b>Onreal</b></a><div><a href="#properties">Properties</a><a href="#landlords">Landlords</a><a href="#investors">Investors</a><a href="#about">About us</a></div><a class="cta" href="#contact">Contact us</a><button type="button" class="menu" aria-expanded="false">Menu</button></nav>
+
+<header id="top">
+<div class="orb"></div><div class="orb two-o"></div>
+<div class="hero">
+<h1>Property opportunities. Clear communication. Considered management.</h1>
+<p>We help landlords explore suitable arrangements for their properties and help investors identify and assess property opportunities.</p>
+<a class="btn solid" href="#contact" data-tab="0">Discuss your property</a><a class="btn" href="#contact" data-tab="1">Share your investment requirements</a>
+</div>
+<img class="bg" src="https://unsplash.com/photos/kAK180Tg94s/download?force=true&w=2000" alt="">
+<aside class="side"><h3>How can we help?</h3><a href="#contact" data-tab="0"><b>I own a property</b><span>Explore company lets and serviced accommodation</span></a><a href="#contact" data-tab="1"><b>I want to invest</b><span>Share your budget, locations and strategy</span></a></aside>
+</header>
+
+<div class="ticker" aria-hidden="true"><div><span>Property sourcing</span><span>Opportunity assessment</span><span>Setup coordination</span><span>Ongoing management</span><span>Company lets</span><span>Serviced accommodation</span><span>Property sourcing</span><span>Opportunity assessment</span><span>Setup coordination</span><span>Ongoing management</span><span>Company lets</span><span>Serviced accommodation</span></div></div>
+<section class="reveal" id="properties"><h2>Properties we work with</h2><p>Stock photos for illustration, not Onreal listings or completed projects.</p><div class="cards"><article class="card"><div class="art"><img class="pic" src="https://unsplash.com/photos/3ygLAmrA_3c/download?force=true&w=800" alt="Row of ivy-covered cottages" loading="lazy"></div><h3>Family homes</h3><p>Houses assessed for letting, with preparation and care agreed in writing.</p></article><article class="card"><div class="art"><img class="pic" src="https://unsplash.com/photos/FZj7diRLG7U/download?force=true&w=800" alt="Period apartment buildings with balconies" loading="lazy"></div><h3>Serviced apartments</h3><p>Furnishing, guest communication, cleaning and routine inspections.</p></article><article class="card"><div class="art"><img class="pic" src="https://unsplash.com/photos/aP--hslgsow/download?force=true&w=800" alt="Green front door of a house" loading="lazy"></div><h3>HMOs</h3><p>Shared homes, subject to licensing, planning and property suitability.</p></article><article class="card"><div class="art"><img class="pic" src="https://unsplash.com/photos/EFicAzZFL7w/download?force=true&w=800" alt="British house" loading="lazy"></div><h3>Buy-to-let</h3><p>Opportunities assessed against your budget, brief and expected costs.</p></article></div></section>
+<section class="two reveal" id="landlords">
+<div><h2>For landlords</h2><p>We explore company lets and serviced accommodation for suitable properties. Arrangements depend on property suitability, permissions, insurance and the signed agreement.</p><a class="btn solid" href="#contact" data-tab="0">Submit your property</a></div>
+<ul><li>Assessing whether your property is suitable</li><li>Discussing the intended use and agreeing clear terms</li><li>Coordinating approved furnishing and preparation</li><li>Arranging guest communication, cleaning and routine inspections</li><li>Agreeing maintenance and handback responsibilities</li></ul>
+</section>
+
+<section class="two reveal" id="investors">
+<div><h2>For investors</h2><p>Strategies may include serviced accommodation, rent-to-rent, HMOs and buy-to-let, depending on the opportunity.</p><p><small>Financial projections are estimates. Income and investment returns are not guaranteed.</small></p><a class="btn solid" href="#contact" data-tab="1">Tell us your requirements</a></div>
+<ul><li>Sourcing property against an agreed brief</li><li>Assessing proposed income, setup costs and operating expenses</li><li>Coordinating due diligence</li><li>Supporting negotiations and property setup</li><li>Arranging agreed management and reporting</li></ul>
+</section>
+
+<section class="reveal" id="about">
+<h2>About us</h2><figure class="wide"><img class="pic" src="https://unsplash.com/photos/AEF2iY3m5qY/download?force=true&w=1600" alt="Stone cottages in the English countryside" loading="lazy"></figure>
+<p>Onreal is a property business focused on clear communication, careful assessment and property care, initially serving Boston, Lincolnshire and the surrounding areas.</p>
+<ol class="steps"><li><h3>Enquire</h3>Tell us about your property or goals.</li><li><h3>Assess</h3>We review suitability, costs and permissions.</li><li><h3>Agree</h3>We set out clear written terms.</li><li><h3>Manage</h3>We coordinate setup and ongoing care.</li></ol>
+</section>
+
+<section class="reveal" id="faq"><h2>Common questions</h2><details class="glass"><summary>Is my property suitable?</summary><p>It depends on the property, its location, permissions and insurance. Send us the details and we will assess it.</p></details><details class="glass"><summary>Do you guarantee rent or returns?</summary><p>No income or investment return is guaranteed by this website. Any terms are those in your signed agreement.</p></details><details class="glass"><summary>Do I need permission for serviced accommodation?</summary><p>You may need consent from your mortgage lender, freeholder, insurer or council. Check before letting.</p></details><details class="glass"><summary>What if I am not sure of my strategy?</summary><p>Choose “Not sure yet” on the investor form and tell us your goals.</p></details></section>
+<section id="contact">
+<h2>Talk to us</h2>
+<div class="glass">
+<div class="tabs"><button type="button" class="btn solid">I’m a landlord</button><button type="button" class="btn">I’m an investor</button></div>
+<form action="https://formsubmit.co/info@onreal.co.uk" method="POST">
+<input type="hidden" name="_cc" value="SHAHIR@onreal.co.uk">
+<input type="hidden" name="_subject" value="New website enquiry">
+<input type="hidden" name="Enquiry type" value="Landlord" id="type">
+<input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Phone<input type="tel" name="phone" required autocomplete="tel"></label>
+<fieldset>
+<label>Property address or postcode<input name="Property address" required></label>
+<label>Property type<select name="Property type"><option>House</option><option>Flat</option><option>Bungalow</option><option>Other</option></select></label>
+<label>Bedrooms and bathrooms<input name="Bedrooms and bathrooms"></label>
+<label>Asking monthly rent (£)<input name="Monthly rent" inputmode="numeric"></label>
+<label>Furnishing<select name="Furnishing"><option>Furnished</option><option>Unfurnished</option></select></label>
+<label>Available from<input type="date" name="Availability"></label>
+</fieldset>
+<fieldset disabled>
+<label>Preferred locations<input name="Locations"></label>
+<label>Investment budget (£)<input name="Budget"></label>
+<label>Preferred strategy<select name="Strategy"><option>Not sure yet</option><option>Serviced accommodation</option><option>Rent-to-rent</option><option>HMO</option><option>Buy-to-let</option></select></label>
+<label>Timeframe<input name="Timeframe"></label>
+<label>Management support<select name="Support"><option>Full management</option><option>Some support</option><option>Setup only</option><option>Not sure yet</option></select></label>
+</fieldset>
+<label class="full">Message<textarea name="message" rows="4"></textarea></label>
+<p class="full"><small>We use these details to reply to your enquiry. The form is delivered by FormSubmit.</small></p>
+<div class="full"><button class="btn solid" style="margin:0">Send enquiry</button><p id="status" role="status"></p></div>
+</form>
+</div>
+</section>
+
+<footer>
+<div class="cols">
+<div><h3>Onreal</h3><p>Property sourcing, assessment, setup and management.</p></div>
+<div><h4>Explore</h4><a href="#properties">Properties</a><a href="#landlords">For landlords</a><a href="#investors">For investors</a><a href="#about">About us</a><a href="#faq">Common questions</a></div>
+<div><h4>Contact</h4><a href="tel:+447423167877">+44 7423 167877</a><a href="mailto:info@onreal.co.uk">info@onreal.co.uk</a><a href="mailto:SHAHIR@onreal.co.uk">SHAHIR@onreal.co.uk</a></div>
+<div><h4>Address</h4><p>Boston, Lincolnshire<br>PE21 0QJ<br>United Kingdom</p></div>
+</div>
+<p class="legal">© <span id="year">2026</span> Onreal. Financial projections are estimates. Income and investment returns are not guaranteed.</p>
+</footer>
+
+<script>
+addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;document.querySelector('.bar').style.transform=`scaleX(${max?scrollY/max:0})`},{passive:true});
+const nav=document.querySelector('nav'),menu=document.querySelector('.menu');
+function setMenu(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'Close':'Menu'}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.getElementById('year').textContent=new Date().getFullYear();
+const tabs=document.querySelectorAll('.tabs button'),sets=document.querySelectorAll('fieldset'),form=document.querySelector('form'),note=document.getElementById('status');
+let current=0;
+function pick(i){current=i;sets.forEach((s,n)=>s.disabled=n!==i);tabs.forEach((t,n)=>{t.classList.toggle('solid',n===i);t.setAttribute('aria-pressed',n===i)});document.getElementById('type').value=i?'Investor':'Landlord'}
+tabs.forEach((t,i)=>t.onclick=()=>pick(i));
+document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()=>pick(+a.dataset.tab)));
+form.onsubmit=async e=>{
+e.preventDefault();note.textContent='Sending your enquiry…';
+const button=form.querySelector('button');button.disabled=true;
+try{
+const r=await fetch('https://formsubmit.co/ajax/info@onreal.co.uk',{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+const d=await r.json();
+if(!r.ok||String(d.success)!=='true')throw 0;
+form.reset();pick(current);note.textContent='Enquiry sent. Thank you, we will be in touch.';
+}catch{note.textContent='Your enquiry was not sent. Please email info@onreal.co.uk or call +44 7423 167877.'}
+button.disabled=false;
+};
+if('IntersectionObserver'in window){
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('hide');io.unobserve(x.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(s=>{s.classList.add('hide');io.observe(s)});
+}
+</script>
+</body>
+</html>
